@@ -1,0 +1,515 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.697710, -36.726608]
+      },
+      "properties": {
+        "id": "albany-dairy-flat-highway-oteha-valley-road",
+        "cameraName": "Albany - Dairy Flat Highway and Oteha Valley Road",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Albany",
+        "roadPrimary": "Dairy Flat Highway",
+        "roadSecondary": "Oteha Valley Road",
+        "source": "https://www.speedcameras.co.nz/cameras/albany-dairy-flat-hwy-oteha-valley-rd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.707517, -36.733279]
+      },
+      "properties": {
+        "id": "albany-albany-expressway-mercari-way",
+        "cameraName": "Albany - Albany Expressway and Mercari Way",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Albany",
+        "roadPrimary": "Albany Expressway",
+        "roadSecondary": "Mercari Way",
+        "source": "https://www.speedcameras.co.nz/cameras/albany-albany-expressway-mercari-way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.978749, -37.042450]
+      },
+      "properties": {
+        "id": "ardmore-papakura-clevedon-road",
+        "cameraName": "Ardmore - Papakura-Clevedon Road",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Ardmore",
+        "roadPrimary": "Papakura-Clevedon Road",
+        "roadSecondary": null,
+        "source": "https://www.speedcameras.co.nz/cameras/ardmore-papakura-clevedon-rd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.760372, -36.863567]
+      },
+      "properties": {
+        "id": "auckland-cbd-newton-road-symonds-street",
+        "cameraName": "Auckland CBD - Newton Road and Symonds Street",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Auckland CBD",
+        "roadPrimary": "Newton Road",
+        "roadSecondary": "Symonds Street",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.757917, -36.854033]
+      },
+      "properties": {
+        "id": "auckland-cbd-union-street-nelson-street",
+        "cameraName": "Auckland CBD - Union Street and Nelson Street",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Auckland CBD",
+        "roadPrimary": "Union Street",
+        "roadSecondary": "Nelson Street",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.759124, -36.857311]
+      },
+      "properties": {
+        "id": "auckland-cbd-hobson-street-cook-street",
+        "cameraName": "Auckland CBD - Hobson Street and Cook Street",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Auckland CBD",
+        "roadPrimary": "Hobson Street",
+        "roadSecondary": "Cook Street",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.6974, -36.8992]
+      },
+      "properties": {
+        "id": "avondale-new-north-road-blockhouse-bay-road",
+        "cameraName": "Avondale - New North Road and Blockhouse Bay Road",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Avondale",
+        "roadPrimary": "New North Road",
+        "roadSecondary": "Blockhouse Bay Road",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.9815, -37.1852]
+      },
+      "properties": {
+        "id": "bombay-mill-road",
+        "cameraName": "Bombay - Mill Road",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Bombay",
+        "roadPrimary": "Mill Road",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.9123, -36.9032]
+      },
+      "properties": {
+        "id": "bucklands-beach-pakuranga-road-aviemore-drive",
+        "cameraName": "Bucklands Beach - Pakuranga Road and Aviemore Drive",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Bucklands Beach",
+        "roadPrimary": "Pakuranga Road",
+        "roadSecondary": "Aviemore Drive",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.6214, -36.7328]
+      },
+      "properties": {
+        "id": "coatesville-coatesville-riverhead-highway",
+        "cameraName": "Coatesville - Coatesville Riverhead Highway",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Coatesville",
+        "roadPrimary": "Coatesville Riverhead Highway",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.6432, -36.6712]
+      },
+      "properties": {
+        "id": "dairy-flat-dairy-flat-highway",
+        "cameraName": "Dairy Flat - Dairy Flat Highway",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Dairy Flat",
+        "roadPrimary": "Dairy Flat Highway",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.9015, -36.9324]
+      },
+      "properties": {
+        "id": "east-tamaki-te-irirangi-drive-smales-road",
+        "cameraName": "East Tamaki - Te Irirangi Drive and Smales Road",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "East Tamaki",
+        "roadPrimary": "Te Irirangi Drive",
+        "roadSecondary": "Smales Road",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.8012, -36.8995]
+      },
+      "properties": {
+        "id": "ellerslie-main-highway-great-south-road",
+        "cameraName": "Ellerslie - Main Highway and Great South Road",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Ellerslie",
+        "roadPrimary": "Main Highway",
+        "roadSecondary": "Great South Road",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.9112, -36.9531]
+      },
+      "properties": {
+        "id": "flat-bush-te-irirangi-drive-accent-drive-nb",
+        "cameraName": "Flat Bush - Te Irirangi Drive and Accent Drive NB",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Flat Bush",
+        "roadPrimary": "Te Irirangi Drive",
+        "roadSecondary": "Accent Drive NB",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.6541, -36.9082]
+      },
+      "properties": {
+        "id": "glen-eden-west-coast-road",
+        "cameraName": "Glen Eden - West Coast Road",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Glen Eden",
+        "roadPrimary": "West Coast Road",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.7214, -36.7932]
+      },
+      "properties": {
+        "id": "glenfield-glenfield-road-kaipatiki-road",
+        "cameraName": "Glenfield - Glenfield Road and Kaipatiki Road",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Glenfield",
+        "roadPrimary": "Glenfield Road",
+        "roadSecondary": "Kaipatiki Road",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.9085, -36.9152]
+      },
+      "properties": {
+        "id": "golflands-botany-road-ti-rakau-drive",
+        "cameraName": "Golflands - Botany Road and Ti Rakau Drive",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Golflands",
+        "roadPrimary": "Botany Road",
+        "roadSecondary": "Ti Rakau Drive",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.7432, -36.8641]
+      },
+      "properties": {
+        "id": "grey-lynn-great-north-road",
+        "cameraName": "Grey Lynn - Great North Road",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Grey Lynn",
+        "roadPrimary": "Great North Road",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.6291, -36.8582]
+      },
+      "properties": {
+        "id": "henderson-lincoln-road-pomaria-road",
+        "cameraName": "Henderson - Lincoln Road and Pomaria Road",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Henderson",
+        "roadPrimary": "Lincoln Road",
+        "roadSecondary": "Pomaria Road",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.7391, -36.9182]
+      },
+      "properties": {
+        "id": "hillsborough-hillsborough-road",
+        "cameraName": "Hillsborough - Hillsborough Road",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Hillsborough",
+        "roadPrimary": "Hillsborough Road",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.8191, -36.9642]
+      },
+      "properties": {
+        "id": "mangere-east-buckland-road-massey-road",
+        "cameraName": "Mangere East - Buckland Road and Massey Road",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Mangere East",
+        "roadPrimary": "Buckland Road",
+        "roadSecondary": "Massey Road",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.8765, -36.9932]
+      },
+      "properties": {
+        "id": "manukau-city-great-south-road-cavendish-drive-s000085",
+        "cameraName": "Manukau City - Great South Road and Cavendish Drive",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Manukau City",
+        "roadPrimary": "Great South Road",
+        "roadSecondary": "Cavendish Drive",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.6852, -36.9124]
+      },
+      "properties": {
+        "id": "new-lynn-rata-street",
+        "cameraName": "New Lynn - Rata Street",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "New Lynn",
+        "roadPrimary": "Rata Street",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.8452, -36.9421]
+      },
+      "properties": {
+        "id": "otahuhu-great-south-road",
+        "cameraName": "Ōtāhuhu - Great South Road",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Ōtāhuhu",
+        "roadPrimary": "Great South Road",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.8691, -36.9612]
+      },
+      "properties": {
+        "id": "otara-east-tamaki-road-bairds-road",
+        "cameraName": "Ōtara - East Tamaki Road and Bairds Road",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Ōtara",
+        "roadPrimary": "East Tamaki Road",
+        "roadSecondary": "Bairds Road",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.7923, -36.8482]
+      },
+      "properties": {
+        "id": "parnell-tamaki-drive",
+        "cameraName": "Parnell - Tamaki Drive",
+        "cameraType": "Speed Camera",
+        "region": "Auckland",
+        "suburb": "Parnell",
+        "roadPrimary": "Tamaki Drive",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.7712, -36.7991]
+      },
+      "properties": {
+        "id": "takapuna-esmonde-road-fred-thomas-drive",
+        "cameraName": "Takapuna - Esmonde Road and Fred Thomas Drive",
+        "cameraType": "Red Light Camera",
+        "region": "Auckland",
+        "suburb": "Takapuna",
+        "roadPrimary": "Esmonde Road",
+        "roadSecondary": "Fred Thomas Drive",
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.8132, -41.2412]
+      },
+      "properties": {
+        "id": "ngauranga-state-highway-1",
+        "cameraName": "Ngāuranga - State Highway 1",
+        "cameraType": "Speed Camera",
+        "region": "Wellington",
+        "suburb": "Ngāuranga",
+        "roadPrimary": "State Highway 1",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.7761, -41.2952]
+      },
+      "properties": {
+        "id": "te-aro-state-highway-1-karo-drive",
+        "cameraName": "Te Aro - State Highway 1 - Karo Drive",
+        "cameraType": "Red Light Camera",
+        "region": "Wellington",
+        "suburb": "Te Aro",
+        "roadPrimary": "State Highway 1 - Karo Drive",
+        "roadSecondary": null,
+        "source": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.7812, -41.2682]
+      },
+      "properties": {
+        "id": "thorndon-state-highway-1",
+        "cameraName": "Thorndon - State Highway 1",
+        "cameraType": "Speed Camera",
+        "region": "Wellington",
+        "suburb": "Thorndon",
+        "roadPrimary": "State Highway 1",
+        "roadSecondary": null,
+        "source": null
+      }
+    }
+  ]
+}

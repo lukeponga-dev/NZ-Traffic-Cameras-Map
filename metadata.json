@@ -1,0 +1,7 @@
+{
+  "name": "NZ Traffic & Camera Explorer",
+  "description": "Interactive map of New Zealand featuring real-time traffic cameras, speed cameras, and GPS navigation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
